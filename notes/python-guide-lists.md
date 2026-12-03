@@ -2,7 +2,7 @@
 
 A **list** stores several values in one variable, in order. You write it with square brackets and commas.
 
-```python
+```pythonvbnm
 pigs = ["Rosa", "Bruno", "Mila"]
 weights = [88, 92, 95]
 ```
